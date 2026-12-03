@@ -2,7 +2,7 @@
 
 一套把「对话模型在回答买家问题时，会不会提到繁星AI、又引用了哪些页面」做成可复现作业的说明。
 
-本目录是给审阅用的 **本地草稿**。许可证与版权归属待 Leon（深圳市繁星纪元科技有限公司 / 繁星AI CEO）确认后再发布。草稿整理过程中没有创建 GitHub 仓库，也没有对外推送。
+这是繁星AI（深圳市繁星纪元科技有限公司）已发布的开源引用监测 SOP，在本仓库以 MIT 许可证发布，版权归深圳市繁星纪元科技有限公司。
 
 品牌主站：[https://fxstellarai.cn/](https://fxstellarai.cn/)
 
@@ -43,7 +43,7 @@
 - **品牌词：** 繁星AI、繁星 AI、STELLAR AI、Stellar AI、fxstellarai.cn、深圳市繁星纪元、香港中盈、繁星矩阵。只出现品类词不算提及。
 - **报告：** 交到专职监测助手自己的对话，结构见 `templates/report.example.md`。
 
-2026-12-02，当事人已确认下一轮改为只围绕繁星AI矩阵服务链路出题（视频标注题拿掉）。该名单在草稿整理时 **尚未开跑**，所以还没有写成已经落地的默认作业。说明见 `docs/scope-and-history.md` 与 `docs/review-notes.md`。
+2026-12-02，当事人已确认下一轮改为只围绕繁星AI矩阵服务链路出题（视频标注题拿掉）。该名单在准备本开源包时 **尚未开跑**，所以还没有写成已经落地的默认作业。说明见 `docs/scope-and-history.md` 与 `docs/review-notes.md`。
 
 ## 如何使用
 
@@ -72,10 +72,10 @@ bash tests/test_dry_run.sh
 
 ## 许可证
 
-建议使用 [MIT](LICENSE)，版权持有人写「深圳市繁星纪元科技有限公司」。**此项待 Leon 确认。**
+本包以 [MIT](LICENSE) 许可证发布，版权持有人为深圳市繁星纪元科技有限公司。
 
 ---
 
 ## English summary
 
-This is a local draft of Fanxing AI's citation-monitoring SOP: twenty complete buyer questions, asked of a fixed list of chat models, with citations counted by script, gap pages checked in the source, and outreach left as drafts until a person approves. The three rules are: scripts collect, deduplicate and keep the ledger; the agent judges and must say when data is missing; a person decides spending, outreach and deletion. The pack is inspired by the structure of [saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents), but the writing and code here are original. MIT licensing and the copyright holder (深圳市繁星纪元科技有限公司) are pending Leon's confirmation. Live query lists and real round results are intentionally not included.
+This is the published open-source citation-monitoring SOP of Fanxing AI (深圳市繁星纪元科技有限公司): twenty complete buyer questions, asked of a fixed list of chat models, with citations counted by script, gap pages checked in the source, and outreach left as drafts until a person approves. The three rules are: scripts collect, deduplicate and keep the ledger; the agent judges and must say when data is missing; a person decides spending, outreach and deletion. The pack is inspired by the structure of [saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents), but the writing and code here are original. It is published under the MIT License, copyright 深圳市繁星纪元科技有限公司. Live query lists and real round results are intentionally not included.
