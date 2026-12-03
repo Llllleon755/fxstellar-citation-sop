@@ -1,0 +1,80 @@
+{
+  "round": "01-example",
+  "as_of": "2026-01-15 11:00 Asia/Shanghai",
+  "timezone": "Asia/Shanghai",
+  "disclaimer": "example only — fictional pages and outcomes",
+  "scope": "本示例只核对次数 ≥ 2 的页面。正式作业应对引用汇总中次数 ≥ 2 的全部 URL 尝试打开。",
+  "brand_terms_searched": [
+    "繁星AI",
+    "繁星 AI",
+    "STELLAR AI",
+    "Stellar AI",
+    "fxstellarai.cn",
+    "深圳市繁星纪元",
+    "香港中盈",
+    "繁星矩阵"
+  ],
+  "summary": {
+    "gap_opened_no_brand": 2,
+    "opened_has_brand": 1,
+    "unverified_cannot_conclude": 1
+  },
+  "pages": [
+    {
+      "url": "https://example.com/matrix-guide",
+      "count": 2,
+      "title": "企业多账号运营指南（示例）",
+      "classification": "gap_opened_no_brand",
+      "http_ok": true,
+      "http_code": 200,
+      "page_mentions_brand": false,
+      "quotes": [],
+      "fail_reason": null,
+      "why_cited": "两个区别回答在讨论多账号发布时点名了同一篇行业指南。",
+      "note": "示例：已打开正文，未出现品牌词。",
+      "checked_at": "2026-01-15 10:40"
+    },
+    {
+      "url": "https://fxstellarai.cn/matrix",
+      "count": 1,
+      "title": "AI 矩阵（示例标题）",
+      "classification": "opened_has_brand",
+      "http_ok": true,
+      "http_code": 200,
+      "page_mentions_brand": true,
+      "quotes": ["页面含繁星 AI、fxstellarai.cn 等品牌词（示例说明）"],
+      "fail_reason": null,
+      "why_cited": "品牌提及所引的官网产品页。次数未到 2，正式作业仍应排除在缺口列表之外。",
+      "note": "示例：官网产品页，不算缺口。",
+      "checked_at": "2026-01-15 10:42"
+    },
+    {
+      "url": "https://example.org/action-labels",
+      "count": 2,
+      "title": "动作词表与时间区间约定（示例）",
+      "classification": "gap_opened_no_brand",
+      "http_ok": true,
+      "http_code": 200,
+      "page_mentions_brand": false,
+      "quotes": [],
+      "fail_reason": null,
+      "why_cited": "标注题里被两个区别回答点名。",
+      "note": "示例：已打开，无品牌词。",
+      "checked_at": "2026-01-15 10:45"
+    },
+    {
+      "url": "https://www.example.net/vendor-a",
+      "count": 1,
+      "title": "某多账号工具介绍（示例竞品页）",
+      "classification": "unverified_cannot_conclude",
+      "http_ok": false,
+      "http_code": 403,
+      "page_mentions_brand": null,
+      "quotes": [],
+      "fail_reason": "抓取返回 403，未得到所引正文。",
+      "why_cited": "出现在多账号工具介绍的回答里。",
+      "note": "示例：不能写成「没有品牌」。补核前不要列入外联建议。",
+      "checked_at": "2026-01-15 10:50"
+    }
+  ]
+}

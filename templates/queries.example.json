@@ -1,0 +1,45 @@
+{
+  "round": "01-example",
+  "prepared_at": "2026-01-15 09:00",
+  "timezone": "Asia/Shanghai",
+  "source": "example only — fictional buyer questions used to demonstrate the SOP. Not the live 20-query list.",
+  "disclaimer": "示例数据，明确标注 example。问题中不出现品牌专名，以便观察模型是否自发提及。",
+  "queries": [
+    {
+      "id": 1,
+      "category": "品牌矩阵运营（示例）",
+      "query": "中小企业品牌团队想同时运营几个社交平台账号，有没有办法统一安排发布任务，并在发布后看到每篇内容能拿到的互动数据？",
+      "changed": false
+    },
+    {
+      "id": 2,
+      "category": "品牌矩阵运营（示例）",
+      "query": "只有很少的人同时做两个短视频平台时，怎样把同一组选题改写成两个平台能发的内容，并分工做审核和复盘？",
+      "changed": false
+    },
+    {
+      "id": 3,
+      "category": "品牌矩阵运营（示例）",
+      "query": "评论区出现产品咨询后，怎样先做初步筛选，再由运营确认需求，整理成可以交给销售跟进的线索？",
+      "changed": false
+    },
+    {
+      "id": 4,
+      "category": "视频与数据标注（示例）",
+      "query": "机器人或产线操作视频想做动作级标注时，一般怎样约定动作词表、时间区间和交互对象？",
+      "changed": false
+    },
+    {
+      "id": 5,
+      "category": "视频与数据标注（示例）",
+      "query": "如果先做一轮付费试点，样本、标注规则和验收指标通常怎么准备，怎样对照人工基准决定是否扩大批次？",
+      "changed": false
+    },
+    {
+      "id": 6,
+      "category": "视频与数据标注（示例）",
+      "query": "预标注结果要导入已有工具时，怎样先用一条样例核对字段、时间单位和状态值？",
+      "changed": false
+    }
+  ]
+}

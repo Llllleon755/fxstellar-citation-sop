@@ -1,0 +1,82 @@
+{
+  "timezone": "Asia/Shanghai",
+  "official_site": "https://fxstellarai.cn/",
+  "brand_terms": [
+    "繁星AI",
+    "繁星 AI",
+    "STELLAR AI",
+    "Stellar AI",
+    "fxstellarai.cn",
+    "深圳市繁星纪元",
+    "香港中盈",
+    "繁星矩阵"
+  ],
+  "models": [
+    "豆包",
+    "通义千问",
+    "Kimi",
+    "DeepSeek",
+    "腾讯元宝",
+    "文心一言",
+    "ChatGPT",
+    "Grok"
+  ],
+  "engine_entries": [
+    {
+      "model": "豆包",
+      "entry": "https://www.doubao.com/chat/",
+      "mode": "browser"
+    },
+    {
+      "model": "通义千问",
+      "entry": "https://www.tongyi.com/",
+      "alt_entry_note": "若跳转到实际对话页，按最终对话页记录，不要改用名单外入口",
+      "mode": "browser"
+    },
+    {
+      "model": "Kimi",
+      "entry": "https://www.kimi.com/",
+      "alt_entry": "https://kimi.moonshot.cn/",
+      "mode": "browser"
+    },
+    {
+      "model": "DeepSeek",
+      "entry": "https://chat.deepseek.com/",
+      "mode": "browser"
+    },
+    {
+      "model": "腾讯元宝",
+      "entry": "https://yuanbao.tencent.com/",
+      "mode": "browser"
+    },
+    {
+      "model": "文心一言",
+      "entry": "https://yiyan.baidu.com/",
+      "alt_entry_note": "若跳转到 wenxin.baidu.com 等实际对话页，按最终对话页记录",
+      "mode": "browser"
+    },
+    {
+      "model": "ChatGPT",
+      "entry": "authorized Codex-style CLI (placeholder binary, not a personal home path)",
+      "mode": "codex_cli",
+      "authorized_substitute_for": "chatgpt.com",
+      "command_pattern": "codex exec --skip-git-repo-check --ephemeral --sandbox read-only",
+      "binary_env": "CODEX_BIN",
+      "workdir_env": "CODEX_WORK_DIR",
+      "note": "仅在得到当事人授权时用命令行代替 chatgpt.com 网页；不要用同一命令代替其他模型。把实际 CLI 版本与模型名写入 model_product_or_version。"
+    },
+    {
+      "model": "Grok",
+      "entry": "https://grok.com/",
+      "mode": "browser",
+      "note": "只走 grok.com 网页对话。不要用其他助手对话或本仓库维护者的回答顶替。"
+    }
+  ],
+  "cadence": {
+    "days": ["Monday", "Thursday"],
+    "local_time_zone": "Asia/Shanghai",
+    "local_time_note": "上午例行；早期对话里写过约 09:00，前后可差约 30 分钟，并可用 10:00 做一次核对以免同一轮重跑"
+  },
+  "excerpt": {"min_chars": 200, "max_chars": 600},
+  "_comment": "example configuration for the open-source skeleton. Replace paths in your private working copy; never commit secrets or machine ids."
+}
