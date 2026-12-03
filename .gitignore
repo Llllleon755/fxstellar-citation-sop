@@ -1,0 +1,28 @@
+# Local rounds and live ledgers — keep them out of a public clone
+rounds/
+work/
+*.lock
+.env
+.env.*
+!.env.example
+
+# Secrets and machine-local paths
+**/credentials*
+**/*token*
+**/*secret*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional private attachments (screenshots of live answers)
+*.png
+*.jpg
+*.jpeg
+!docs/**/*.png

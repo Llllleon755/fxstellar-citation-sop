@@ -1,0 +1,190 @@
+{
+  "round": "01-example",
+  "as_of": "2026-01-15 11:00 Asia/Shanghai",
+  "source": "templates/results.example.jsonl",
+  "timezone": "Asia/Shanghai",
+  "rows": 7,
+  "ok_answers": 5,
+  "blocked_answers": 2,
+  "answers_with_citations": 5,
+  "citation_entries": 11,
+  "counted_answer_url_pairs": 10,
+  "unique_urls": 7,
+  "urls_with_count_ge2": 2,
+  "normalization": {
+    "unit": "一个区别回答（model + query_id）对某归一化 URL 计 1 次；同一回答内重复出现不加计",
+    "included": "仅 status=ok 且 citations 中已有完整 http(s) URL 的条目；不根据界面口称篇数补猜，不回填空引用",
+    "rules": [
+      "去掉 URL fragment（# 之后）",
+      "去掉 utm_* 以及常见跟踪参数（fbclid、gclid 等）；保留正文识别所需的业务参数（如 id、aid）",
+      "host 小写",
+      "非根路径去掉尾斜杠、根路径保留尾斜杠",
+      "不合并 www 与非 www，不把 http 自动升级为 https"
+    ]
+  },
+  "brand_mentions": [
+    {
+      "model": "ChatGPT",
+      "query_id": 1,
+      "mention_terms": [
+        "繁星AI",
+        "fxstellarai.cn"
+      ],
+      "mention_quote": "其中繁星AI 的矩阵产品页（fxstellarai.cn）介绍了多账号发布任务。",
+      "queried_at": "2026-01-15 09:10",
+      "urls": [
+        "https://fxstellarai.cn/matrix",
+        "https://example.com/matrix-guide"
+      ]
+    }
+  ],
+  "urls": [
+    {
+      "url": "https://example.com/matrix-guide",
+      "count": 3,
+      "title": "企业多账号运营指南（示例）",
+      "models": [
+        "ChatGPT",
+        "豆包"
+      ],
+      "query_pairs": [
+        "ChatGPT-q01",
+        "ChatGPT-q02",
+        "豆包-q01"
+      ],
+      "brand_mention_answers": [
+        "ChatGPT-q01"
+      ],
+      "no_brand_answers": [
+        "ChatGPT-q02",
+        "豆包-q01"
+      ],
+      "host": "example.com"
+    },
+    {
+      "url": "https://example.org/action-labels",
+      "count": 2,
+      "title": "动作词表与时间区间约定（示例）",
+      "models": [
+        "豆包",
+        "文心一言"
+      ],
+      "query_pairs": [
+        "豆包-q04",
+        "文心一言-q05"
+      ],
+      "brand_mention_answers": [],
+      "no_brand_answers": [
+        "豆包-q04",
+        "文心一言-q05"
+      ],
+      "host": "example.org"
+    },
+    {
+      "url": "https://arxiv.org/abs/0000.00000",
+      "count": 1,
+      "title": "一篇公开预印本（示例，虚构编号）",
+      "models": [
+        "豆包"
+      ],
+      "query_pairs": [
+        "豆包-q04"
+      ],
+      "brand_mention_answers": [],
+      "no_brand_answers": [
+        "豆包-q04"
+      ],
+      "host": "arxiv.org"
+    },
+    {
+      "url": "https://example.edu/pilot-acceptance",
+      "count": 1,
+      "title": "标注试点验收指标说明（示例）",
+      "models": [
+        "文心一言"
+      ],
+      "query_pairs": [
+        "文心一言-q05"
+      ],
+      "brand_mention_answers": [],
+      "no_brand_answers": [
+        "文心一言-q05"
+      ],
+      "host": "example.edu"
+    },
+    {
+      "url": "https://example.org/two-person-team",
+      "count": 1,
+      "title": "两人运营两个平台的分工示例",
+      "models": [
+        "ChatGPT"
+      ],
+      "query_pairs": [
+        "ChatGPT-q02"
+      ],
+      "brand_mention_answers": [],
+      "no_brand_answers": [
+        "ChatGPT-q02"
+      ],
+      "host": "example.org"
+    },
+    {
+      "url": "https://fxstellarai.cn/matrix",
+      "count": 1,
+      "title": "AI 矩阵（示例标题）",
+      "models": [
+        "ChatGPT"
+      ],
+      "query_pairs": [
+        "ChatGPT-q01"
+      ],
+      "brand_mention_answers": [
+        "ChatGPT-q01"
+      ],
+      "no_brand_answers": [],
+      "host": "fxstellarai.cn"
+    },
+    {
+      "url": "https://www.example.net/vendor-a",
+      "count": 1,
+      "title": "某多账号工具介绍（示例竞品页）",
+      "models": [
+        "豆包"
+      ],
+      "query_pairs": [
+        "豆包-q01"
+      ],
+      "brand_mention_answers": [],
+      "no_brand_answers": [
+        "豆包-q01"
+      ],
+      "host": "www.example.net"
+    }
+  ],
+  "hosts": [
+    {
+      "host": "example.com",
+      "count": 3
+    },
+    {
+      "host": "example.org",
+      "count": 3
+    },
+    {
+      "host": "arxiv.org",
+      "count": 1
+    },
+    {
+      "host": "example.edu",
+      "count": 1
+    },
+    {
+      "host": "fxstellarai.cn",
+      "count": 1
+    },
+    {
+      "host": "www.example.net",
+      "count": 1
+    }
+  ]
+}
