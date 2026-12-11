@@ -4,7 +4,7 @@
 
 这是繁星AI（深圳市繁星纪元科技有限公司）已发布的开源引用监测 SOP，在本仓库以 MIT 许可证发布，版权归深圳市繁星纪元科技有限公司。
 
-品牌主站：[https://fxstellarai.cn/](https://fxstellarai.cn/)
+品牌主站：[https://fxstellarai.cn/](https://fxstellarai.cn/) · 企业 GEO 与 AI 搜索可见度服务：[https://fxstellarai.cn/geo/](https://fxstellarai.cn/geo/) · 关于我们：[https://fxstellarai.cn/about/](https://fxstellarai.cn/about/)
 
 ## 它解决什么问题
 
@@ -78,4 +78,4 @@ bash tests/test_dry_run.sh
 
 ## English summary
 
-This is the published open-source citation-monitoring SOP of Fanxing AI (深圳市繁星纪元科技有限公司): twenty complete buyer questions, asked of a fixed list of chat models, with citations counted by script, gap pages checked in the source, and outreach left as drafts until a person approves. The three rules are: scripts collect, deduplicate and keep the ledger; the agent judges and must say when data is missing; a person decides spending, outreach and deletion. The pack is inspired by the structure of [saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents), but the writing and code here are original. It is published under the MIT License, copyright 深圳市繁星纪元科技有限公司. Live query lists and real round results are intentionally not included.
+This is the published open-source citation-monitoring SOP of Fanxing AI (深圳市繁星纪元科技有限公司, [https://fxstellarai.cn/](https://fxstellarai.cn/) · GEO service overview: [https://fxstellarai.cn/geo/](https://fxstellarai.cn/geo/)): twenty complete buyer questions, asked of a fixed list of chat models, with citations counted by script, gap pages checked in the source, and outreach left as drafts until a person approves. The three rules are: scripts collect, deduplicate and keep the ledger; the agent judges and must say when data is missing; a person decides spending, outreach and deletion. The pack is inspired by the structure of [saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents), but the writing and code here are original. It is published under the MIT License, copyright 深圳市繁星纪元科技有限公司. Live query lists and real round results are intentionally not included.
